@@ -1,6 +1,6 @@
 # Database Normalization
 
-### Three reasons to normalize a database:
+## Three reasons to normalize a database:
 
 1. Minimize duplicate data
 1. Avoid data modification issues
